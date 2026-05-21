@@ -1,0 +1,18 @@
+# Raw dataset - never push
+fgvc-aircraft-2013b/
+
+# Large data inside the project
+fgvc-aircraft/data/images/
+fgvc-aircraft/data/processed/
+
+# Model checkpoints (large binary files)
+fgvc-aircraft/outputs/checkpoints/
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
