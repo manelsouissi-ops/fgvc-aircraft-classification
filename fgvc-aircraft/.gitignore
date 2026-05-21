@@ -1,15 +1,9 @@
 data/images/
 data/processed/
 outputs/checkpoints/
-outputs/figures/
-outputs/results.csv
 __pycache__/
 *.pth
 *.pyc
 .ipynb_checkpoints/
 .env
 *.egg-info/
-dist/
-build/
-.venv/
-venv/
